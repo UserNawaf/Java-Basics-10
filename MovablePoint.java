@@ -2,8 +2,8 @@ public class MovablePoint implements Movable {
 
     public int x;
     public int y;
-    int xSpeed;
-    private int ySpeed;
+    private  xSpeed;
+    private  int ySpeed;
 
 
     MovablePoint(int x, int y, int xSpeed, int ySpeed)
