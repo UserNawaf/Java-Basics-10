@@ -3,14 +3,18 @@ public class Main {
 
 
         Movable p1 = new MovablePoint(1,3,8,9);
-        System.out.println(p1);
         p1.moveUp();
         System.out.println(p1);
+
         p1.moveDown();
-        System.out.println(p1);
+    System.out.println(p1);
+
         p1.moveLeft();
-        System.out.println(p1);
+     System.out.println(p1);
+        
         p1.moveRight();
+      System.out.println(p1);
+
 
 
     }
