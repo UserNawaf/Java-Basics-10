@@ -1,7 +1,7 @@
 public class MovablePoint implements Movable {
 
-    public int x;
-    public int y;
+    private int x;
+    private  int y;
     private  xSpeed;
     private  int ySpeed;
 
